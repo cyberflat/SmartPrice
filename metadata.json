@@ -1,0 +1,7 @@
+{
+  "name": "SmartPrice Expert - 스마트 최저가 검색기",
+  "description": "실시간 Google 검색 엔진을 활용하여 숨겨진 할인, 세일 예측, 리퍼브 정보까지 찾아주는 쇼핑 인텔리전스 도구",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
